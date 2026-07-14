@@ -1,0 +1,1 @@
+while creating the dishes table, I noticed the price should be a decimal type instead of an integer or a float. and in service logic, I will make sure to handle the price as a decimal to avoid any precision issues. 
